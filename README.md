@@ -11,3 +11,7 @@ Python (Pillow, numpy) draws the frames and ffmpeg encodes them.
 The presenter is labeled as an AI character. Nothing is published automatically.
 
 MIT
+
+## Demo
+
+[Watch the batch 1 demo video](examples/demo-batch1.mp4) with the virtual presenter and all six batch 1 effects.
